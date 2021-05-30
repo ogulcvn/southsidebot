@@ -13,7 +13,7 @@ exports.run = async (client, message, args) => {
     const bilgilendirme = new Discord.MessageEmbed()
         .setColor('RED')
         .setTitle('Satış Bilgilendirme')
-        .addField("Örnek", `${prefix}satış (Kategori İsmi) (Müşteri Discord ID) (Alınan Ücret) (Ulaşım/Bağlantı Adresi) (Resim URL)`)
+        .addField("Örnek", `${prefix}satış (Kategori İsmi) (Müşteri Discord ID) (Alınan Ücret) (Ulaşım Adresi) (Resim URL)`)
         .setFooter(message.author.tag, message.author.avatarURL({
             dynamic: true
         }))   
